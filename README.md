@@ -14,3 +14,7 @@ The Go Home Music Box plays a gentle, unmistakable melody when it is time to wra
 
 ## Inventor
 Ishwar A Iyer
+
+## Upgrade Ideas
+- Soft warm LED glow synchronized with the melody
+- Location-aware mode that triggers based on commute time
